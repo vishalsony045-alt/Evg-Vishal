@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evangelist Vishal | Helping People</title>
+  
+  <!-- CSS Start -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #f7f9fb;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(135deg, #3b5998, #192f6a);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    h1 { margin: 0; font-size: 2.5rem; }
+    .tagline { font-style: italic; margin-top: .5rem; }
+
+    main { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+
+    section { margin-bottom: 2rem; }
+    h2 { color: #192f6a; border-bottom: 2px solid #3b5998; padding-bottom: .3rem; }
+
+    form input, form textarea {
+      width: 100%;
+      margin: .5rem 0;
+      padding: .8rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #3b5998;
+      color: white;
+      border: none;
+      padding: .8rem 1.2rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover { background: #2e4482; }
+
+    footer {
+      background: #192f6a;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: .9rem;
+    }
+  </style>
+  <!-- CSS End -->
+
+</head>
+<body>
+  <header>
+    <h1>Evangelist Vishal</h1>
+    <p class="tagline">Helping People Through Prayer and Faith</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m <strong>Evangelist Vishal</strong>. My mission is to help people
+        find hope, faith, and healing through the power of prayer.  
+        If you need support or someone to pray with you, I’m here to help.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Prayer Line</h2>
+      <p>📞 <strong>0310-4622332</strong></p>
+      <p>You can call or WhatsApp me for prayer or spiritual support.</p>
+    </section>
+
+    <section id="message">
+      <h2>Send a Message</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <textarea id="messageInput" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <div id="msg"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Evangelist Vishal | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS Start -->
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const msgBox = document.getElementById('msg');
+      msgBox.innerText = `Thank you, ${name}! Your message has been received.`;
+      this.reset();
+    });
+  </script>
+  <!-- JS End -->
+</body>
+</html>
